@@ -1,0 +1,3 @@
+[submodule "projects/lab-2-Alan-Honglikai"]
+	path = projects/lab-2-Alan-Honglikai
+	url = git@github.com:AI-on-Chip-at-NCKU-EE/lab-2-Alan-Honglikai.git

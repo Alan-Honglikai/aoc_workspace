@@ -3,4 +3,7 @@ build
 obj_dir
 *.vcd
 projects/*
+!projects/lab-2-Alan-Honglikai
+!projects/lab-3-Alan-Honglikai
+!projects/lab-4-Alan-Honglikai
 .vscode
